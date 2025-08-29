@@ -1,0 +1,192 @@
+.footer-div1{
+  padding-bottom: 30px;
+  padding-top: 100px;
+  /* background: url(../Images/image\ 1933\ \(1\).svg); */
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-color: #151515;
+}
+
+.footer-text-div2{
+
+}
+
+.footer-text-div2 h4{
+color: #E2E2E2;
+font-family: Inter;
+font-size: 20px;
+font-style: normal;
+font-weight: 700;
+line-height: 26px; /* 150% */
+text-transform: capitalize;
+margin-bottom: 20px;
+}
+
+.footer-text-div2 p{
+color: #999;
+font-family: Inter;
+font-size: 16px;
+font-style: normal;
+font-weight: 400;
+line-height: 25px; /* 168.75% */
+margin-top: 8px;
+margin-bottom: 0px;
+}
+
+
+.footer-logo1{
+    margin-top: 20px;
+}
+
+.footer-text-div2 h3{
+color: #C9C9C9;
+font-family: Inter;
+font-size: 18px;
+font-style: normal;
+font-weight: 700;
+line-height: 27px; /* 150% */
+text-transform: capitalize;
+margin-top: 35px;
+}
+
+.social-footer-icons-div1{
+    display: flex;
+    align-items: center;
+    column-gap: 20px;
+}
+
+
+
+
+
+
+
+
+
+.footer-last-sec-div1{
+margin-top: 70px;
+}
+
+.footer-last-sec-linediv2{
+    width: 100%;
+    height: 1px;
+    background: #595959;
+}
+
+.footer-last-sec-div3{
+display: flex;
+align-items: center;
+justify-content: space-between;
+margin-top: 28px;
+}
+
+.footer-last-sec-div3 div p{
+    color: #FFF;
+font-family: Poppins;
+font-size: 12px;
+font-style: normal;
+font-weight: 400;
+line-height: 20px; /* 175% */
+margin-bottom: 0px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (max-width: 576px) {
+    .footer-div1{
+  padding-bottom: 30px;
+  padding-top: 70px;
+}
+
+.footer-text-div2{
+margin-top: 40px;
+}
+
+.footer-text-div2 h4{
+font-size: 23px;
+line-height: 26px; /* 150% */
+}
+
+.footer-text-div2 p{
+font-size: 16px;
+line-height: 26px; /* 168.75% */
+margin-top: 14px;
+}
+
+
+.footer-logo1{
+    margin-top: 20px;
+}
+
+.footer-text-div2 h3{
+font-size: 20px;
+line-height: 28px; /* 150% */
+margin-top: 35px;
+}
+
+.social-footer-icons-div1{
+    display: flex;
+    align-items: center;
+    column-gap: 20px;
+    justify-content: center;
+    margin-top: 26px;
+}
+
+
+
+
+
+
+
+.footer-last-sec-div1{
+margin-top: 40px;
+}
+
+.footer-last-sec-linediv2{
+    width: 100%;
+    height: 1px;
+    background: #595959;
+}
+
+.footer-last-sec-div3{
+display: block;
+text-align: center;
+margin-top: 24px;
+}
+
+.footer-last-sec-div3 div p{
+text-align: center;
+}
+
+
+
+}

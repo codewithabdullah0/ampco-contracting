@@ -1,0 +1,313 @@
+.safety-banner-div1{
+padding-top: 70px;
+padding-bottom: 60px;
+}
+
+.safety-banner-text-div1 ul{
+padding-left: 20px;
+margin-bottom: 0px;
+}
+
+.safety-banner-text-div1 ul li{
+color: #F16810;
+font-family: Poppins;
+font-size: 18px;
+font-style: normal;
+font-weight: 500;
+line-height: 46px; /* 255.556% */
+margin-bottom: 0px;
+}
+
+.safety-banner-text-div1 ul li::marker{
+color: #F16810;
+}
+
+.safety-banner-text-div1 h1{
+color: #000;
+font-family: Poppins;
+font-size: 50px;
+font-style: normal;
+font-weight: 700;
+line-height: 56px; /* 92% */
+}
+
+.safety-banner-text-div1 p{
+color: #595959;
+font-family: Poppins;
+font-size: 20px;
+font-style: normal;
+font-weight: 400;
+line-height: 28px; /* 130% */
+margin-top: 22px;
+}
+
+.safety-banner-div1 .container div img{
+    margin-top: 35px;
+    margin-bottom: 50px;
+}
+
+.safety-banner-text-div2 h1{
+color: #02293D;
+font-family: Poppins;
+font-size: 50px;
+font-style: normal;
+font-weight: 700;
+line-height: 56px; /* 102% */
+}
+
+.safety-banner-text-div2 p{
+color: #595959;
+font-family: Poppins;
+font-size: 18px;
+font-style: normal;
+font-weight: 400;
+line-height: 26px; /* 144.444% */
+margin-top: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.safety-practice-div1{
+padding-top: 80px;
+padding-bottom: 80px;
+background: #231F20;
+position: relative;
+overflow: hidden;
+}
+
+.practice-svg-div1{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+}
+
+.safety-practice-text-div1 h2{
+color: #FFF;
+font-family: Poppins;
+font-size: 42px;
+font-style: normal;
+font-weight: 700;
+line-height: 50px; /* 121.429% */
+text-align: center;
+}
+
+.safety-cards-row-div1{
+    margin-top: 64px;
+    row-gap: 18px;
+}
+
+.safety-cards-row-div1 .col-lg-4{
+    padding-left: 9px;
+    padding-right: 9px;
+}
+
+
+.safety-practice-card-div1{
+padding: 44px 32px;
+padding-bottom: 18px !important;
+background: #FFF;
+min-height: 100%;
+}
+
+.safety-practice-card-img1{
+    min-height: 55px;
+    display: flex;
+    align-items: end;
+}
+
+.safety-practice-card-div1 p{
+color: #02293D;
+font-family: Inter;
+font-size: 14px;
+font-style: normal;
+font-weight: 400;
+line-height: 22px; /* 175.358% */
+text-transform: capitalize;
+margin-top: 20px;
+}
+
+.safety-practice-card-li1{
+display: flex;
+align-items: center;
+column-gap: 25px;
+}
+
+.safety-practice-card-li1 ul{
+    padding-left: 18px;
+}
+
+.safety-practice-card-li1 ul li{
+color: #000;
+font-family: Inter;
+font-size: 13px;
+font-style: normal;
+font-weight: 400;
+line-height: 22px; /* 175.358% */
+text-transform: capitalize;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (max-width: 576px) {
+.safety-banner-div1{
+padding-top: 60px;
+padding-bottom: 60px;
+}
+
+.safety-banner-text-div1 ul{
+padding-left: 20px;
+margin-bottom: 0px;
+}
+
+.safety-banner-text-div1 ul li{
+font-size: 16px;
+line-height: 30px; /* 255.556% */
+margin-bottom: 03px;
+}
+
+.safety-banner-text-div1 h1{
+font-size: 36px;
+line-height: 44px; /* 92% */
+}
+
+.safety-banner-text-div1 p{
+font-size: 16px;
+line-height: 24px; /* 130% */
+margin-top: 19px;
+}
+
+.safety-banner-div1 .container div img{
+    margin-top: 23px;
+    margin-bottom: 36px;
+}
+
+.safety-banner-text-div2 h1{
+font-size: 34px;
+line-height: 42px; /* 102% */
+}
+
+.safety-banner-text-div2 p{
+font-size: 16px;
+line-height: 24px; /* 144.444% */
+margin-top: 18px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.safety-practice-div1{
+padding-top: 70px;
+padding-bottom: 70px;
+}
+
+.practice-svg-div1{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+}
+
+.safety-practice-text-div1 h2{
+font-size: 34px;
+line-height: 42px; /* 121.429% */
+}
+
+.safety-cards-row-div1{
+    margin-top: 50px;
+    row-gap: 20px;
+}
+
+.safety-cards-row-div1 .col-lg-4{
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+
+.safety-practice-card-div1{
+padding: 36px 30px;
+padding-bottom: 18px !important;
+background: #FFF;
+min-height: 100%;
+}
+
+.safety-practice-card-img1{
+    min-height: 55px;
+    display: flex;
+    align-items: end;
+}
+
+.safety-practice-card-div1 p{
+color: #02293D;
+font-family: Inter;
+font-size: 14px;
+font-style: normal;
+font-weight: 400;
+line-height: 22px; /* 175.358% */
+text-transform: capitalize;
+margin-top: 20px;
+}
+
+.safety-practice-card-li1{
+display: flex;
+align-items: center;
+column-gap: 22px;
+}
+
+.safety-practice-card-li1 ul{
+    padding-left: 18px;
+}
+
+.safety-practice-card-li1 ul li{
+color: #000;
+font-family: Inter;
+font-size: 13px;
+font-style: normal;
+font-weight: 400;
+line-height: 22px; /* 175.358% */
+text-transform: capitalize;
+}
+
+}
